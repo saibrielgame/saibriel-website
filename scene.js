@@ -1,11 +1,15 @@
 {
   // The battle at the top of the page. Every figure is a model from the game, seen from closer to the ground.
   // A frame is [x, y, wide, high, foot x, foot y] in img/figures.webp.
-  const A = {"grubbling":[[398,1784,131,174,77.2,168.2],[0,1784,140,177,77.2,173.2],[533,1784,140,174,77.2,173.2],[385,1965,131,168,77.2,168.2],[144,1784,131,176,77.2,173.2],[1646,1570,131,181,77.2,173.2]],"cutpurse":[[1781,1570,115,181,60.0,176.0],[1515,1570,127,182,60.0,181.0],[1252,1570,127,184,60.0,181.0],[279,1784,115,175,60.0,176.0],[1383,1570,128,183,60.0,181.0],[1120,1570,128,190,60.0,181.0]],"doorlout":[[625,1570,161,197,58.2,186.4],[295,1570,161,200,58.2,191.4],[790,1570,161,195,58.2,191.4],[955,1570,161,191,58.2,186.4],[460,1570,161,198,58.2,191.4],[130,1570,161,206,58.2,191.4]],"tollogre":[[1173,0,250,343,112.5,319.2],[904,0,265,346,127.5,326.2],[0,410,265,337,127.5,326.2],[1020,410,250,327,112.5,319.2],[1427,0,237,343,99.5,326.2],[663,0,237,353,99.5,326.2]],"captain":[[642,410,182,330,104.5,317.8],[269,410,188,334,104.5,323.8],[828,410,188,330,104.5,323.8],[1479,410,182,321,104.5,317.8],[461,410,177,331,104.5,323.8],[1668,0,177,339,104.5,323.8]],"kessa":[[999,751,154,272,98.0,263.2],[810,1321,233,225,172.0,216.2],[1157,751,181,270,75.0,261.2],[1047,1321,299,225,75.0,216.2]],"bruma":[[1713,1050,234,245,116.5,228.4],[0,1321,280,245,162.5,228.4],[284,1321,226,245,108.5,228.4],[514,1321,292,245,108.5,228.4]],"ilyr":[[1802,410,159,303,72.0,291.2],[1665,410,133,305,72.0,289.2],[756,751,239,286,72.0,279.2]],"tovin":[[1006,1050,177,254,75.0,242.2],[1187,1050,177,254,75.0,242.2],[1368,1050,136,253,75.0,241.2]],"proud3":[[1342,751,135,267,64.0,260.4],[1481,751,135,267,64.0,260.4],[1620,751,233,267,70.0,260.4],[0,1050,246,267,64.0,260.4]],"golem":[[1274,410,201,324,87.0,308.6],[1508,1050,201,253,87.0,237.6]],"dragon":[[677,1784,374,170,200.5,127.5],[0,751,374,295,200.5,247.5],[378,751,374,295,200.5,247.5],[1055,1784,374,170,200.5,127.5],[250,1050,374,256,200.5,127.5],[628,1050,374,256,200.5,127.5],[1433,1784,381,170,200.5,127.5],[0,1965,381,170,200.5,127.5]],"volley":[[0,0,277,406,138.0,377.4]],"mages2":[[472,0,187,387,96.0,366.4],[281,0,187,394,96.0,373.4]],"skimble":[[1870,1321,126,210,55.0,207.0],[1350,1321,131,213,60.0,210.0],[1485,1321,131,213,60.0,210.0],[0,1570,126,210,55.0,207.0],[1620,1321,121,213,50.0,210.0],[1745,1321,121,213,50.0,210.0]]};
+  const A = {"grubbling":[[915,1515,131,174,77.2,168.2],[517,1515,140,177,77.2,173.2],[1050,1515,140,174,77.2,173.2],[1194,1515,131,168,77.2,168.2],[661,1515,131,176,77.2,173.2],[263,1515,131,181,77.2,173.2]],"cutpurse":[[398,1515,115,181,60.0,176.0],[132,1515,127,182,60.0,181.0],[1767,1298,127,184,60.0,181.0],[796,1515,115,175,60.0,176.0],[0,1515,128,183,60.0,181.0],[1635,1298,128,190,60.0,181.0]],"doorlout":[[1140,1298,161,197,58.2,186.4],[810,1298,161,200,58.2,191.4],[1305,1298,161,195,58.2,191.4],[1470,1298,161,191,58.2,186.4],[975,1298,161,198,58.2,191.4],[645,1298,161,206,58.2,191.4]],"tollogre":[[1173,0,250,343,112.5,319.2],[904,0,265,346,127.5,326.2],[0,410,265,337,127.5,326.2],[1020,410,250,327,112.5,319.2],[1427,0,237,343,99.5,326.2],[663,0,237,353,99.5,326.2]],"captain":[[642,410,182,330,104.5,317.8],[269,410,188,334,104.5,323.8],[828,410,188,330,104.5,323.8],[1479,410,182,321,104.5,317.8],[461,410,177,331,104.5,323.8],[1668,0,177,339,104.5,323.8]],"kessa":[[243,751,154,272,98.0,263.2],[1253,1041,233,225,172.0,216.2],[401,751,181,270,75.0,261.2],[1490,1041,299,225,75.0,216.2]],"bruma":[[205,1041,234,245,116.5,228.4],[443,1041,280,245,162.5,228.4],[727,1041,226,245,108.5,228.4],[957,1041,292,245,108.5,228.4]],"ilyr":[[1802,410,159,303,72.0,291.2],[1665,410,133,305,72.0,289.2],[0,751,239,286,72.0,279.2]],"tovin":[[1351,751,177,254,75.0,242.2],[1532,751,177,254,75.0,242.2],[1713,751,136,253,75.0,241.2]],"proud3":[[586,751,135,267,64.0,260.4],[725,751,135,267,64.0,260.4],[864,751,233,267,70.0,260.4],[1101,751,246,267,64.0,260.4]],"golem":[[1274,410,201,324,87.0,308.6],[0,1041,201,253,87.0,237.6]],"volley":[[0,0,277,406,138.0,377.4]],"mages2":[[472,0,187,387,96.0,366.4],[281,0,187,394,96.0,373.4]],"skimble":[[385,1298,126,210,55.0,207.0],[1793,1041,131,213,60.0,210.0],[0,1298,131,213,60.0,210.0],[515,1298,126,210,55.0,207.0],[135,1298,121,213,50.0,210.0],[260,1298,121,213,50.0,210.0]]};
+  // The red dragon and its fire, in img/emberwing.webp: [x, y, wide, high, middle x, middle y, mouth x, mouth y]; the fire stands on its mouth or foot
+  const E = {"dragon":[[0,0,570,310,334.0,147.0,192.0,37.7],[574,0,578,287,342.0,201.0,192.0,36.8],[1156,0,583,374,347.0,290.0,192.2,34.5],[1743,0,585,437,349.0,356.0,192.5,31.3],[0,441,585,449,348.0,371.0,192.8,28.1],[589,441,581,419,344.0,344.0,193.0,25.8],[1174,441,575,342,338.0,267.0,193.1,25.0],[1753,441,569,313,332.0,159.0,193.0,25.8],[0,894,564,424,327.0,163.0,192.8,28.1],[568,894,560,477,324.0,164.0,192.5,31.3],[1132,894,560,443,324.0,159.0,192.2,34.5],[1696,894,564,385,328.0,152.0,192.0,36.8]],"jet":[[0,1375,438,411,391.7,26.9],[442,1375,438,411,391.7,26.9],[884,1375,438,411,391.7,26.9],[1326,1375,438,411,391.7,26.9],[1768,1375,438,411,391.7,26.9],[0,1790,438,411,391.7,26.9],[442,1790,438,411,391.7,26.9],[884,1790,438,411,391.7,26.9],[1326,1790,438,411,391.7,26.9],[1768,1790,438,411,391.7,26.9],[0,2205,438,411,391.7,26.9],[442,2205,438,411,391.7,26.9],[884,2205,438,411,391.7,26.9],[1326,2205,438,411,391.7,26.9]],"blaze":[[1768,2205,115,200,57.5,200],[1887,2205,115,200,57.5,200],[2006,2205,115,200,57.5,200],[2125,2205,115,200,57.5,200],[2244,2205,115,200,57.5,200],[0,2620,115,200,57.5,200],[119,2620,115,200,57.5,200],[238,2620,115,200,57.5,200],[357,2620,115,200,57.5,200],[476,2620,115,200,57.5,200],[595,2620,115,200,57.5,200],[714,2620,115,200,57.5,200],[833,2620,115,200,57.5,200],[952,2620,115,200,57.5,200],[1071,2620,115,200,57.5,200],[1190,2620,115,200,57.5,200]]};
   const top = document.getElementById('top'), canvas = document.getElementById('battle'), g = canvas.getContext('2d');
   const still = matchMedia('(prefers-reduced-motion:reduce)').matches;
   const load = src => { const i = new Image(); i.src = src; return i; };
-  const art = load('img/figures.webp'), fire = load('img/fire.webp'), bits = load('img/bits.webp');
+  const art = load('img/figures.webp'), fire = load('img/fire.webp'), bits = load('img/bits.webp'), red = load('img/emberwing.webp');
+  let awake = false;  // the dragon comes as soon as its picture is there, the battle does not wait for it
+  red.decode().then(() => { awake = true; }).catch(() => {});
   const rnd = (a, b) => a + Math.random() * (b - a), pick = list => list[Math.floor(Math.random() * list.length)];
 
   // Two versions of the painting: [left, top, wide, high] in its own dots
@@ -97,14 +101,16 @@
       if (k >= 1) { s.gone = true; strike(s.f, s.kind === 'ice' ? 2 : 1, .8); }
     }
     shots = shots.filter(s => !s.gone);
-    if (!dragon && (next -= dt) < 0) dragon = {x: right + 420, t: 0, spit: 0};
+    if (!dragon && awake && (next -= dt) < 0) dragon = {x: right + 420, t: 0, jet: 0, lit: 0};
     if (dragon) {
-      const d = dragon; d.t += dt; d.x -= (tall ? 380 : 470) * dt; d.y = (tall ? 640 : 610) + 26 * Math.sin(d.t * 2);
-      d.hot = d.x < front + 420 && d.x > left + 100;
-      if (d.hot && (d.spit -= dt) < 0) {
-        d.spit = .013; const x = d.x - 175 * size, y = d.y + 4;
-        fx.push({kind: 'breath', x, y, vx: rnd(-560, -400), vy: rnd(500, 660), t: 0, last: .62, a: rnd(-.5, .5), big: rnd(60, 120), n: Math.floor(rnd(0, 4))});
-        for (const f of foes) if (!f.fly && Math.abs(f.x - (x - 300)) < 40 && Math.random() < .3) { strike(f, 2, 1); fx.push({kind: 'small', x: f.x, y: f.y, t: 0, last: 1.1, n: Math.floor(rnd(0, 8))}); }
+      const d = dragon, big = d.big = tall ? .85 : 1; d.t += dt; d.x -= (tall ? 380 : 470) * dt; d.y = 1030 - 438 * big + 16 * Math.sin(d.t * 2);
+      const [,,,,,, mx, my] = d.frame = E.dragon[Math.floor(d.t * 15) % E.dragon.length];
+      d.mx = d.x - mx * big; d.my = d.y + my * big;
+      const to = d.mx - 240 * big, hot = to < front - 30 && d.x > left + 330 * big;  // only when it is past our own side
+      d.jet = Math.max(0, Math.min(1, d.jet + (hot ? 4 : -5) * dt));
+      if (d.jet > .9) {
+        if ((d.lit -= dt) < 0) { d.lit = .1; fx.push({kind: 'blaze', x: to + rnd(-20, 30), y: rnd(962, 1072), t: 0, last: rnd(1.3, 2), big: rnd(.55, 1), n: Math.floor(rnd(0, 16))}); }
+        for (const f of foes) if (!f.fly && Math.abs(f.x - to) < 90 * big && Math.random() < 9 * dt) strike(f, 2, .8);
       }
       if (d.x < left - 460) { dragon = null; next = 9; }
     }
@@ -119,13 +125,15 @@
     g.scale(big * flip, big); g.drawImage(art, sx, sy, w, h, -ax, -ay, w, h); g.restore();
   };
   const bit = (col, row, x, y, big, turn = 0) => { g.save(); g.translate(x, y); if (turn) g.rotate(turn); g.drawImage(bits, col * 72, row * 72, 72, 72, -big / 2, -big / 2, big, big); g.restore(); };
+  const flare = (what, n, x, y, wide, high) => { const [sx, sy, w, h, ax, ay] = E[what][n % E[what].length]; g.save(); g.translate(x, y); g.scale(wide / .8, high / .8); g.drawImage(red, sx, sy, w, h, -ax, -ay, w, h); g.restore(); };
+  const glow = (x, y, r, strong) => { const c = g.createRadialGradient(x, y, 0, x, y, r); c.addColorStop(0, `rgba(255,120,36,${strong})`); c.addColorStop(1, 'rgba(255,90,20,0)'); g.fillStyle = c; g.fillRect(x - r, y - r, 2 * r, 2 * r); };
   const shade = (x, y, r) => { g.fillStyle = 'rgba(24,30,14,.34)'; g.beginPath(); g.ellipse(x, y, r, r * .2, 0, 0, 7); g.fill(); };
   const BIG = {grubbling: 48, cutpurse: 46, doorlout: 62, tollogre: 80, captain: 62, volley: 104, mages2: 80, golem: 84, kessa: 46, bruma: 72, ilyr: 50, tovin: 40, proud3: 46};
 
   const draw = () => {
     g.clearRect(left - 9, -400, right - left + 18, 1600);
     if (!tall) { const y = 924; shade(left + 170, y, 70); figure('skimble', Math.floor(clock * 6), left + 170 + 12 * Math.sin(clock * .7), y, 1.75); }
-    const all = [...us.map(u => [u.y, u]), ...foes.map(f => [f.y, f]), ...fx.filter(e => e.kind === 'pillar' || e.kind === 'small').map(e => [e.y + 1, e])].sort((a, b) => a[0] - b[0]);
+    const all = [...us.map(u => [u.y, u]), ...foes.map(f => [f.y, f]), ...fx.filter(e => e.kind === 'pillar' || e.kind === 'blaze').map(e => [e.y + 1, e])].sort((a, b) => a[0] - b[0]);
     for (const [, o] of all) if (o.who) shade(o.x, o.y - 2, BIG[o.who] * o.big * (o.fly ? .7 : 1));
     for (const [, o] of all) {
       if (o.kind === 'pillar') {
@@ -133,7 +141,10 @@
         const glow = g.createRadialGradient(o.x, o.y, 10, o.x, o.y, 260); glow.addColorStop(0, `rgba(255,190,70,${.55 * grow})`); glow.addColorStop(1, 'rgba(255,150,40,0)');
         g.fillStyle = glow; g.fillRect(o.x - 260, o.y - 260, 520, 520);
         g.drawImage(fire, n % 6 * 208, Math.floor(n / 6) * 304, 208, 304, o.x - w / 2, o.y - h, w, h);
-      } else if (o.kind === 'small') { const n = (Math.floor(o.t * 12) + o.n) % 8; g.drawImage(fire, n * 104, 608, 104, 104, o.x - 52, o.y - 96, 104, 104); }
+      } else if (o.kind === 'blaze') {
+        const k = o.t / o.last, live = Math.min(1, o.t * 6) * Math.min(1, (1 - k) * 2.2);
+        g.globalAlpha = Math.min(1, live * 1.6); flare('blaze', Math.floor(o.t * 13) + o.n, o.x, o.y, o.big * 1.25, o.big * 1.25 * (.35 + .65 * live)); g.globalAlpha = 1;
+      }
       else if (o.every) {
         const frames = A[o.who].length, k = o.t / o.every, n = frames === 1 ? 0 : k > .84 ? frames - 1 : frames === 2 ? 0 : k > .77 ? frames - 2 : k > .5 ? 1 : 0;
         figure(o.who, n, o.x, o.y + (frames > 2 ? 2 * Math.sin(clock * 3 + o.x) : 0), o.big, -1);
@@ -145,13 +156,20 @@
       if (s.kind === 'ice') { bit(0, 2, s.x, s.y, 74, s.a + Math.PI / 2); continue; }
       g.save(); g.translate(s.x, s.y); g.rotate(s.a); g.lineCap = 'round'; g.strokeStyle = '#14263a'; g.lineWidth = 9; g.beginPath(); g.moveTo(-34, 0); g.lineTo(26, 0); g.stroke(); g.strokeStyle = '#e9c48a'; g.lineWidth = 5; g.stroke(); g.fillStyle = '#f4f7fb'; g.beginPath(); g.moveTo(40, 0); g.lineTo(20, -8); g.lineTo(20, 8); g.fill(); g.restore();
     }
-    if (dragon) figure('dragon', dragon.hot ? 6 + Math.floor(clock * 5) % 2 : Math.floor(clock * 9) % 6, dragon.x, dragon.y, 1.45 * (tall ? .85 : 1), -1);
+    if (dragon && dragon.frame) {
+      const d = dragon, [sx, sy, w, h, ax, ay] = d.frame, to = d.mx - 240 * d.big;
+      g.fillStyle = 'rgba(20,24,30,.16)'; g.beginPath(); g.ellipse(d.x + 40, 1040, 190 * d.big, 24, 0, 0, 7); g.fill();
+      g.save(); g.translate(d.x, d.y); g.scale(-d.big, d.big); g.drawImage(red, sx, sy, w, h, -ax, -ay, w, h); g.restore();
+      if (d.jet > 0) {
+        g.globalCompositeOperation = 'lighter'; glow(d.mx, d.my, 90 * d.big, .7 * d.jet); glow(to, 990, 330 * d.big, .45 * d.jet); g.globalCompositeOperation = 'source-over';
+        g.globalAlpha = Math.min(1, d.jet * 2); flare('jet', Math.floor(d.t * 18), d.mx, d.my, d.big * (.5 + .5 * d.jet), d.big * (.3 + .7 * d.jet)); g.globalAlpha = 1;
+      }
+    }
     for (const e of fx) {
       const k = e.t / e.last;
       if (e.kind === 'dust') { g.globalAlpha = .75 * (1 - k); bit(2, 3, e.x, e.y, e.big * (1 + k)); }
       if (e.kind === 'ember') { g.globalAlpha = 1 - k; bit(Math.floor(e.big) % 4, 0, e.x, e.y, e.big); }
       if (e.kind === 'star') { g.globalAlpha = 1 - k; bit(0, 3, e.x, e.y, 60 + 90 * k, k); }
-      if (e.kind === 'breath') { g.globalAlpha = Math.min(1, (1 - k) * 3); bit(e.n, 0, e.x, e.y, e.big * (.35 + 1.4 * k), 2.45 + e.a); }
       g.globalAlpha = 1;
     }
   };

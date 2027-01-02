@@ -33,7 +33,7 @@ nav a:hover{background:#ffffff1f}
 #battle{opacity:0;transition:opacity .5s}#battle.on{opacity:1}
 #top h1{position:absolute;z-index:2;left:var(--line);top:5%;width:min(40vw,72svh,620px)}
 .go{display:flex;flex-wrap:wrap;align-items:center;gap:10px 20px}
-#top .go{position:absolute;z-index:2;left:calc(var(--line) + .6vw);top:calc(5% + min(40vw,72svh,620px)*.335);color:#fff;font-weight:700;font-size:20px}
+#top .go{position:absolute;z-index:2;left:calc(var(--line) + .6vw);top:calc(5% + min(40vw,72svh,620px)*.357);color:#fff;font-weight:700;font-size:20px}
 #top .go span{text-shadow:0 1px 6px #0b2b3acc,0 0 2px #0b2b3a}
 .btn{display:inline-flex;align-items:center;min-height:50px;padding:8px 26px;border-radius:10px;border:0;background:var(--red);color:#fff;font:700 21px Grenze,Georgia,serif;text-decoration:none;cursor:pointer;box-shadow:inset 0 -3px #0003}
 .btn:hover{background:#bb2939}
@@ -67,6 +67,7 @@ nav a:hover{background:#ffffff1f}
 #maps{background:var(--pine);color:#fff}
 .clips{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(28px,3.4vw,46px) clamp(18px,2.4vw,32px);margin-top:clamp(28px,4vw,46px)}
 .clips figure{margin:0}.clips video{display:block;width:100%;height:auto;aspect-ratio:8/5;object-fit:cover;border-radius:14px;background:#0c2e1f}
+.clips .wide{grid-column:1/-1}.clips .wide video{aspect-ratio:1280/592;border-radius:18px}
 .clips h3{margin:16px 0 4px}
 .also{margin-top:clamp(32px,4vw,48px);font-size:clamp(20px,1.8vw,23px);max-width:70ch}
 #heroes .title{padding-block:clamp(56px,8vw,100px) clamp(28px,4vw,44px)}
@@ -129,7 +130,7 @@ footer small{grid-column:1/-1;font-size:16px;color:#c3cbe6}
  #road{margin-top:-30px}
  #spells ul{grid-template-columns:repeat(3,minmax(0,1fr))}
 }
-@media(max-height:520px) and (min-aspect-ratio:1/1){#top .go{display:grid;justify-items:start;gap:6px;top:calc(4% + min(40vw,72svh,620px)*.33);font-size:18px}#top h1{top:3%}#top .btn{min-height:44px;font-size:19px}}
+@media(max-height:520px) and (min-aspect-ratio:1/1){#top .go{display:grid;justify-items:start;gap:6px;top:calc(4% + min(40vw,72svh,620px)*.352);font-size:18px}#top h1{top:3%}#top .btn{min-height:44px;font-size:19px}}
 @media(max-aspect-ratio:1/1){
  #top .scene{height:min(calc(100svh - 124px),160vw)}
  #top picture img{object-position:50% 100%}
